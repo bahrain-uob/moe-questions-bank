@@ -14,7 +14,7 @@ import { FunctionsStack } from "./stacks/FunctionsStack";
 export default {
   config(_input) {
     return {
-      name: "moe-questions-bank",
+      name: "moe-questions-bankNV",
       region: "us-east-1",
     };
   },
@@ -34,7 +34,7 @@ export default {
       app
         .stack(DBStack)
         .stack(MyStack)
-        // .stack(KnowledgeBaseStack)
+        //.stack(KnowledgeBaseStack)
         .stack(StorageStack)
         .stack(BedrockKbLambdaStack)
         .stack(FunctionsStack)
